@@ -1,0 +1,19 @@
+# Local Vivado output
+/build/
+.Xil/
+*.cache/
+*.gen/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.hw/
+*.jou
+*.log
+*.wdb
+*.vcd
+*.dcp
+*.str
+*.backup.*
+# Desktop files
+Thumbs.db
+.DS_Store
